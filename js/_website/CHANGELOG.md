@@ -1,5 +1,11 @@
 # website
 
+## 0.66.0
+
+### Features
+
+- [#12162](https://github.com/gradio-app/gradio/pull/12162) [`81278c4`](https://github.com/gradio-app/gradio/commit/81278c41110b94e7bee9b4fe493b5df72afd4b13) - Fix huggingface-hub issue in lite.  Thanks @aliabd!
+
 ## 0.65.0
 
 ### Features
